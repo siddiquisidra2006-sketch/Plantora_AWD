@@ -1,0 +1,404 @@
+.supplier-products-page {
+  min-height: 100vh;
+  padding: 55px 6%;
+  background: #f5fafb;
+  color: #28596a;
+}
+
+.supplier-products-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  padding-bottom: 35px;
+  border-bottom: 1px solid #d5e7ec;
+}
+
+.supplier-products-top > div:first-child span {
+  color: #4c9bb7;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.supplier-products-top h1 {
+  margin: 10px 0;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #28596a;
+}
+
+.supplier-products-top p {
+  margin: 0;
+  font-size: 18px;
+  color: #7095a3;
+}
+
+.supplier-products-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.back-btn,
+.add-product-btn,
+.section-heading button {
+  border: 1px solid #c8e2eb;
+  border-radius: 25px;
+  padding: 13px 22px;
+  background: white;
+  color: #287a9c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.add-product-btn,
+.section-heading button {
+  background: #52acd2;
+  color: white;
+  border-color: #52acd2;
+}
+
+.back-btn:hover,
+.add-product-btn:hover,
+.section-heading button:hover {
+  opacity: 0.85;
+}
+
+
+/* SUPPLIER INFO */
+
+.supplier-info-box {
+  margin: 35px 0;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  background: white;
+  border: 1px solid #d8e9ee;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.supplier-info-box div {
+  padding: 25px 30px;
+}
+
+.supplier-info-box div + div {
+  border-left: 1px solid #d8e9ee;
+}
+
+.supplier-info-box span {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b9ba7;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.supplier-info-box strong {
+  font-size: 20px;
+  color: #28596a;
+}
+
+
+/* PRODUCTS SECTION */
+
+.products-section {
+  background: white;
+  border: 1px solid #d8e9ee;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.section-heading span {
+  color: #4c9bb7;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  margin: 8px 0 0;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: #28596a;
+}
+
+
+/* TABLE */
+
+.supplier-products-table-wrapper {
+  overflow-x: auto;
+}
+
+.supplier-products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.supplier-products-table th {
+  padding: 16px 12px;
+  background: #f1f8fa;
+  color: #5c8998;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-align: left;
+  border-bottom: 1px solid #d8e9ee;
+}
+
+.supplier-products-table td {
+  padding: 17px 12px;
+  border-bottom: 1px solid #e2edf0;
+  color: #527b89;
+  font-size: 14px;
+}
+
+.supplier-products-table td strong {
+  color: #28596a;
+}
+
+.supplier-product-image {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #d8e9ee;
+}
+
+
+/* STATUS */
+
+.status-active,
+.status-inactive {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.status-active {
+  background: #e5f5ec;
+  color: #36805a;
+}
+
+.status-inactive {
+  background: #f8e9e9;
+  color: #a95d5d;
+}
+
+
+/* ACTIONS */
+
+.product-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #e5f3f8;
+  color: #287a9c;
+}
+
+.delete-btn {
+  background: #fae8e8;
+  color: #b65b5b;
+}
+
+
+/* EMPTY */
+
+.supplier-empty {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.empty-icon {
+  font-size: 45px;
+  color: #58a7c2;
+}
+
+.supplier-empty h3 {
+  margin: 15px 0 8px;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #28596a;
+}
+
+.supplier-empty p {
+  color: #7898a4;
+}
+
+.supplier-empty button {
+  margin-top: 15px;
+  border: none;
+  border-radius: 25px;
+  padding: 13px 22px;
+  background: #52acd2;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.supplier-loading {
+  padding: 60px;
+  text-align: center;
+  color: #6f929e;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+  .supplier-products-top {
+    flex-direction: column;
+  }
+
+  .supplier-products-actions {
+    padding-top: 0;
+  }
+
+  .supplier-info-box {
+    grid-template-columns: 1fr;
+  }
+
+  .supplier-info-box div + div {
+    border-left: none;
+    border-top: 1px solid #d8e9ee;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+}
+.supplier-form-card {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 40px;
+  background: white;
+  border: 1px solid #d8e9ee;
+  border-radius: 20px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 9px;
+  color: #5c8998;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #cfe2e8;
+  border-radius: 8px;
+  background: #fbfdfe;
+  color: #28596a;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #52acd2;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group small {
+  display: block;
+  margin-top: 7px;
+  color: #8aa4ae;
+  font-size: 12px;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid #e1edf0;
+}
+
+.cancel-btn,
+.save-btn {
+  padding: 13px 25px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: white;
+  color: #527b89;
+  border: 1px solid #cfe2e8;
+}
+
+.save-btn {
+  background: #52acd2;
+  color: white;
+  border: 1px solid #52acd2;
+}
+
+.save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .supplier-form-card {
+    padding: 25px;
+  }
+}

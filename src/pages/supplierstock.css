@@ -1,0 +1,73 @@
+/* STOCK MANAGEMENT */
+
+.stock-update-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stock-update-box input {
+  width: 70px;
+  padding: 9px 8px;
+  border: 1px solid #cfe2e8;
+  border-radius: 6px;
+  background: #fbfdfe;
+  color: #28596a;
+  font-size: 13px;
+  text-align: center;
+  outline: none;
+}
+
+.stock-update-box input:focus {
+  border-color: #52acd2;
+}
+
+.stock-update-box button {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 6px;
+  background: #52acd2;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.stock-update-box button:hover {
+  opacity: 0.85;
+}
+
+.stock-update-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* STOCK STATUS */
+
+.stock-good,
+.stock-low,
+.stock-out {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.stock-good {
+  background: #e5f5ec;
+  color: #36805a;
+}
+
+.stock-low {
+  background: #fff4dc;
+  color: #a87928;
+}
+
+.stock-out {
+  background: #fae8e8;
+  color: #b65b5b;
+}

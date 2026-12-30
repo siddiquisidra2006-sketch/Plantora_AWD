@@ -1,0 +1,405 @@
+.admin-products-page {
+  min-height: calc(100vh - 150px);
+  background: #f5fafc;
+  padding: 50px 6%;
+  box-sizing: border-box;
+}
+
+.admin-products-header {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #dcecef;
+}
+
+.admin-products-header span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #5795a4;
+}
+
+.admin-products-header h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  font-weight: normal;
+  color: #285866;
+  margin: 8px 0;
+}
+
+.admin-products-header p {
+  margin: 0;
+  color: #78959c;
+  font-size: 13px;
+}
+
+.add-product-btn {
+  border: none;
+  background: #397f90;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.add-product-btn:hover {
+  background: #2f6f7f;
+}
+
+
+/* SEARCH */
+
+.product-tools {
+  max-width: 1200px;
+  margin: 25px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-tools input {
+  width: 350px;
+  padding: 12px 15px;
+  border: 1px solid #d7e7eb;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+}
+
+.product-tools input:focus {
+  border-color: #70aebb;
+}
+
+.product-count {
+  color: #75929a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+
+/* FORM */
+
+.product-form-card {
+  max-width: 1200px;
+  margin: 25px auto;
+  padding: 30px;
+  background: white;
+  border: 1px solid #dfedef;
+  border-radius: 12px;
+}
+
+.form-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.form-card-heading span {
+  color: #5994a1;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.form-card-heading h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #315d68;
+  font-weight: normal;
+  margin: 6px 0 0;
+}
+
+.close-form {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  color: #78969d;
+  cursor: pointer;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.admin-form-grid label {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: #69878e;
+  margin-bottom: 7px;
+}
+
+.admin-form-grid input,
+.admin-form-grid select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #d9e7ea;
+  border-radius: 6px;
+  background: #fbfdfe;
+  outline: none;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.cancel-btn,
+.save-product-btn {
+  padding: 11px 18px;
+  border-radius: 6px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  border: 1px solid #d4e5e9;
+  background: white;
+  color: #67868e;
+}
+
+.save-product-btn {
+  border: none;
+  background: #397f90;
+  color: white;
+}
+
+
+/* TABLE */
+
+.products-table-card {
+  max-width: 1200px;
+  margin: 25px auto;
+  background: white;
+  border: 1px solid #dfedef;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-heading {
+  padding: 25px 30px;
+  border-bottom: 1px solid #e5eef0;
+}
+
+.table-heading span {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: #77a0a8;
+}
+
+.table-heading h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #315d68;
+  font-weight: normal;
+  margin: 5px 0 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 15px 25px;
+  text-align: left;
+  background: #f7fbfc;
+  color: #76939a;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+td {
+  padding: 18px 25px;
+  border-top: 1px solid #edf3f4;
+  color: #526f76;
+  font-size: 13px;
+}
+
+td strong {
+  color: #315d68;
+  font-weight: 600;
+}
+
+.category-badge {
+  background: #e7f5f8;
+  color: #4d8b99;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 9px;
+}
+
+.stock-good,
+.stock-low,
+.stock-out {
+  font-weight: 700;
+}
+
+.stock-good {
+  color: #4e8b72;
+}
+
+.stock-low {
+  color: #c18a45;
+}
+
+.stock-out {
+  color: #bd6464;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  background: transparent;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.edit-btn {
+  color: #4b8c9b;
+}
+
+.delete-btn {
+  color: #bd6969;
+}
+
+.no-products {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.no-products h3 {
+  color: #496c74;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.no-products p {
+  color: #8aa1a6;
+  font-size: 13px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .admin-products-header {
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .product-tools {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .product-tools input {
+    width: 100%;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-products-page {
+    padding: 30px 20px;
+  }
+
+}
+.product-tools {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.product-tools select {
+  padding: 14px 16px;
+  border: 1px solid #d5e4e9;
+  background: white;
+  color: #294d58;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.product-tools select:focus {
+  border-color: #277b91;
+}
+
+.refresh-product-btn {
+  border: none;
+  background: #edf7fa;
+  color: #277b91;
+  padding: 10px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.refresh-product-btn:hover {
+  background: #dceff4;
+}
+
+.description-field {
+  grid-column: 1 / -1;
+}
+
+.description-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #d5e4e9;
+  resize: vertical;
+  font-family: inherit;
+  outline: none;
+}
+
+.description-field textarea:focus {
+  border-color: #277b91;
+}
+
+.admin-products-back {
+  margin-top: 25px;
+  border: none;
+  background: transparent;
+  color: #277b91;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.admin-products-back:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,367 @@
+.profile-page {
+  min-height: calc(100vh - 140px);
+  background: #f5fafb;
+  padding: 60px 7%;
+}
+
+.profile-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.profile-heading > span {
+  color: #5b9aa7;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.profile-heading h1 {
+  margin: 12px 0 10px;
+  color: #294f57;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  font-weight: 500;
+}
+
+.profile-heading p {
+  color: #82979b;
+  font-size: 14px;
+}
+
+
+/* =========================
+   PROFILE GRID
+========================= */
+
+.profile-layout {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.profile-card {
+  background: white;
+  border: 1px solid #e1eef0;
+  padding: 30px;
+  box-shadow: 0 10px 35px rgba(52, 93, 101, 0.06);
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf3f4;
+}
+
+.card-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e5f4f6;
+  color: #4e909c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+}
+
+.card-heading span {
+  color: #79a1a7;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.card-heading h2 {
+  margin: 4px 0 0;
+  color: #315c65;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+
+/* =========================
+   CUSTOMER DETAILS
+========================= */
+
+.details-list {
+  margin-top: 10px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f5f6;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row span {
+  color: #8ba0a4;
+  font-size: 12px;
+}
+
+.detail-row strong {
+  color: #3d656d;
+  font-size: 12px;
+  text-align: right;
+  max-width: 60%;
+}
+
+
+/* =========================
+   ORDERS
+========================= */
+
+.no-orders {
+  text-align: center;
+  padding: 45px 15px 20px;
+}
+
+.empty-order-icon {
+  color: #8db6bd;
+  font-size: 32px;
+}
+
+.no-orders h3 {
+  color: #416b73;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 15px 0 8px;
+}
+
+.no-orders p {
+  color: #91a3a6;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.no-orders button,
+.view-order-btn {
+  border: none;
+  background: #4f919d;
+  color: white;
+  padding: 11px 20px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.no-orders button:hover,
+.view-order-btn:hover {
+  background: #315f68;
+}
+
+
+/* =========================
+   ORDER BOX
+========================= */
+
+.order-box {
+  margin-top: 25px;
+  border: 1px solid #e5eff1;
+  padding: 20px;
+  background: #fbfdfe;
+}
+
+.order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e7f0f1;
+}
+
+.order-top span,
+.order-info span {
+  display: block;
+  color: #8ca1a5;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 6px;
+}
+
+.order-top strong {
+  color: #386771;
+  font-size: 13px;
+}
+
+.order-status {
+  background: #e2f3ed;
+  color: #47816c !important;
+  padding: 6px 10px;
+  font-size: 8px !important;
+  letter-spacing: 1px !important;
+}
+
+.order-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 20px 0;
+}
+
+.order-info strong {
+  color: #426a72;
+  font-size: 12px;
+}
+
+.view-order-btn {
+  width: 100%;
+}
+
+
+/* =========================
+   LOGOUT
+========================= */
+
+.logout-card {
+  grid-column: 1 / -1;
+  background: #e7f4f6;
+  border: 1px solid #d8ebee;
+  padding: 28px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.logout-card > div > span {
+  color: #6f999f;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.logout-card h2 {
+  margin: 7px 0;
+  color: #315f68;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.logout-card p {
+  margin: 0;
+  color: #779499;
+  font-size: 12px;
+}
+
+.logout-card button {
+  flex-shrink: 0;
+  border: 1px solid #5d929b;
+  background: transparent;
+  color: #477f88;
+  padding: 12px 25px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.logout-card button:hover {
+  background: #4f919d;
+  color: white;
+}
+
+
+/* =========================
+   LOGIN REQUIRED
+========================= */
+
+.profile-login-page {
+  min-height: calc(100vh - 140px);
+  background: #f5fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.profile-login-box {
+  background: white;
+  border: 1px solid #e1eef0;
+  padding: 55px;
+  text-align: center;
+  max-width: 420px;
+  box-shadow: 0 15px 45px rgba(52, 93, 101, 0.08);
+}
+
+.profile-symbol {
+  font-size: 42px;
+  color: #6ba2ac;
+}
+
+.profile-login-box h2 {
+  color: #315f68;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+}
+
+.profile-login-box p {
+  color: #8a9da1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.profile-login-box button {
+  margin-top: 15px;
+  background: #4f919d;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 750px) {
+
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .logout-card {
+    grid-column: auto;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-heading h1 {
+    font-size: 30px;
+  }
+
+  .detail-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .detail-row strong {
+    text-align: left;
+    max-width: 100%;
+  }
+}

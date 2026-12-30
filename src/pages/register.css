@@ -1,0 +1,347 @@
+.register-page {
+  min-height: 100vh;
+  background: #f2f9fb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 45px 20px;
+}
+
+
+/* MAIN CONTAINER */
+
+.register-container {
+  width: 100%;
+  max-width: 1100px;
+
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+
+  background: white;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 20px 60px rgba(50, 110, 125, 0.12);
+}
+
+
+/* LEFT */
+
+.register-intro {
+  background: linear-gradient(
+    145deg,
+    #bfe6ef,
+    #e3f7fb
+  );
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 50px;
+
+  color: #315c67;
+}
+
+.register-logo {
+  width: 70px;
+  height: 70px;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.65);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 30px;
+
+  margin-bottom: 22px;
+}
+
+.register-intro p {
+  margin: 0 0 5px;
+
+  font-size: 11px;
+
+  letter-spacing: 3px;
+
+  color: #5d8d99;
+
+  font-weight: 700;
+}
+
+.register-intro h1 {
+  margin: 0;
+
+  font-family: Georgia, serif;
+
+  font-size: 40px;
+
+  letter-spacing: 5px;
+
+  color: #285765;
+}
+
+.register-intro span {
+  margin-top: 12px;
+
+  font-size: 14px;
+
+  color: #6e8d94;
+}
+
+.register-decoration {
+  margin-top: 45px;
+
+  font-size: 65px;
+
+  opacity: 0.7;
+}
+
+
+/* RIGHT */
+
+.register-box {
+  padding: 45px 60px;
+}
+
+.register-small-title {
+  margin: 0 0 6px;
+
+  color: #6d9aa5;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+
+  font-weight: 700;
+}
+
+.register-box h2 {
+  margin: 0;
+
+  color: #284f5a;
+
+  font-size: 32px;
+}
+
+.register-description {
+  margin: 8px 0 20px;
+
+  color: #7d9298;
+
+  font-size: 13px;
+}
+
+
+/* ROLE */
+
+.register-role-selection {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 8px;
+
+  margin-bottom: 22px;
+}
+
+.register-role {
+  border: 1px solid #d6e8ed;
+
+  background: #f8fcfd;
+
+  color: #759198;
+
+  padding: 10px 5px;
+
+  border-radius: 8px;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.8px;
+
+  cursor: pointer;
+}
+
+.register-role.active {
+  background: #4f9cad;
+
+  border-color: #4f9cad;
+
+  color: white;
+}
+
+
+/* FORM */
+
+.register-form-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 15px;
+}
+
+.register-form-group {
+  margin-bottom: 15px;
+}
+
+.register-form-group label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #5f7d85;
+
+  font-size: 9px;
+
+  letter-spacing: 1.4px;
+
+  font-weight: 700;
+}
+
+.register-form-group input,
+.register-form-group textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d7e8ed;
+
+  background: #f9fcfd;
+
+  border-radius: 8px;
+
+  padding: 12px;
+
+  outline: none;
+
+  font-size: 13px;
+
+  color: #385c65;
+}
+
+.register-form-group input:focus,
+.register-form-group textarea:focus {
+  border-color: #70b3c2;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 3px rgba(112,179,194,0.1);
+}
+
+.register-form-group textarea {
+  height: 75px;
+
+  resize: vertical;
+
+  font-family: inherit;
+}
+
+
+/* SUBMIT */
+
+.register-submit {
+  width: 100%;
+
+  border: none;
+
+  background: #4f9cad;
+
+  color: white;
+
+  padding: 14px;
+
+  border-radius: 9px;
+
+  margin-top: 5px;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.register-submit:hover {
+  background: #397f8e;
+
+  transform: translateY(-1px);
+}
+
+
+/* LOGIN */
+
+.already-account {
+  text-align: center;
+
+  margin: 18px 0 0;
+
+  color: #81959a;
+
+  font-size: 11px;
+}
+
+.already-account a {
+  margin-left: 6px;
+
+  color: #397f8e;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+  .register-container {
+    grid-template-columns: 1fr;
+  }
+
+  .register-intro {
+    padding: 35px;
+  }
+
+  .register-decoration {
+    margin-top: 20px;
+  }
+
+  .register-box {
+    padding: 40px 30px;
+  }
+
+}
+
+@media (max-width: 550px) {
+
+  .register-role-selection {
+    grid-template-columns: 1fr;
+  }
+
+  .register-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
